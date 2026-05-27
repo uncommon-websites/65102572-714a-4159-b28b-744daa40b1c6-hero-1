@@ -1,0 +1,2 @@
+# 65102572-714a-4159-b28b-744daa40b1c6-hero-1
+Hero section variant 1 for 65102572-714a-4159-b28b-744daa40b1c6
